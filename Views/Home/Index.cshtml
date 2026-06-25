@@ -1,0 +1,40 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="p-5 mb-4 bg-white border rounded-3 shadow-sm text-center mt-4">
+    <div class="container-fluid py-5">
+        <h1 class="display-4 fw-bold text-dark">Frontend Application Workspace</h1>
+        <p class="col-md-8 mx-auto fs-5 text-muted">
+            Welcome! This application showcases structured frontend layout designs, responsive grid systems, and components utilizing C# ASP.NET Core MVC framework and Bootstrap components.
+        </p>
+        <a asp-controller="Home" asp-action="Projects" class="btn btn-primary btn-lg px-4 gap-3 mt-2">Explore Projects Hub</a>
+    </div>
+</div>
+
+<div class="row g-4 py-3 row-cols-1 row-cols-md-3">
+    <div class="col">
+        <div class="card h-100 border-0 shadow-sm p-3">
+            <div class="card-body">
+                <h5 class="fw-bold text-primary">Responsive Grid</h5>
+                <p class="text-muted small">Built with responsive column configurations adapting elegantly to varying viewport dimensions seamlessly.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col">
+        <div class="card h-100 border-0 shadow-sm p-3">
+            <div class="card-body">
+                <h5 class="fw-bold text-primary">Semantic Elements</h5>
+                <p class="text-muted small">Leveraging clean layout architectures, explicit navigation headers, component cards, and styling standards.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col">
+        <div class="card h-100 border-0 shadow-sm p-3">
+            <div class="card-body">
+                <h5 class="fw-bold text-primary">Zero Backend Overhead</h5>
+                <p class="text-muted small">Pure presentation architecture showcasing client-side structural form mechanics without structural database overheads.</p>
+            </div>
+        </div>
+    </div>
+</div>

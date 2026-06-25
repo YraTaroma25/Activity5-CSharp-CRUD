@@ -1,0 +1,31 @@
+﻿@model FrontendAppActivity.Models.Project
+
+<div class="container mt-4" style="max-width: 600px;">
+    <div class="card shadow-sm border-0 p-4">
+        <h3 class="fw-bold mb-3">Create New Project Entry</h3>
+        <form asp-action="Create" method="post">
+            <div class="mb-3">
+                <label asp-for="Title" class="form-label small fw-bold text-secondary">Project Title</label>
+                <input asp-for="Title" class="form-control" />
+                <span asp-validation-for="Title" class="text-danger small"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="Description" class="form-label small fw-bold text-secondary">Detailed Description</label>
+                <textarea asp-for="Description" class="form-control" rows="3"></textarea>
+                <span asp-validation-for="Description" class="text-danger small"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="Status" class="form-label small fw-bold text-secondary">Status Configuration</label>
+                <select asp-for="Status" class="form-select">
+                    <option value="Pending">Pending Setup</option>
+                    <option value="Active">Active Development</option>
+                    <option value="Completed">Completed Production</option>
+                </select>
+            </div>
+            <div class="d-flex gap-2 pt-2">
+                <button type="submit" class="btn btn-dark w-100">Save to Database</button>
+                <a asp-action="Index" class="btn btn-outline-secondary w-100">Cancel</a>
+            </div>
+        </form>
+    </div>
+</div>
